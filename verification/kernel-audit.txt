@@ -1,0 +1,22 @@
+26 November 2026. Clean local project, Lean 4.33.1 and exact locked Mathlib dependencies.
+154 local Lean modules in the complete import closure of FinalAudit, including the audit itself, independently kernel-replayed from a fresh source build. All 20 final axiom reports checked, including both original-word assertions.
+Hurwitz.Charge.canonical_valid : propext, Classical.choice, Quot.sound
+Hurwitz.MatchingWords.connected32Equiv : propext, Classical.choice, Quot.sound
+Hurwitz.MatchingWords.connected42Equiv : propext, Classical.choice, Quot.sound
+Hurwitz.Paths.raw32_eq_dp : propext, Classical.choice, Quot.sound
+Hurwitz.Paths.raw42_eq_dp : propext, Classical.choice, Quot.sound
+Hurwitz.Reduction.boundedDP_eq_weightedEval : propext, Classical.choice, Quot.sound
+Hurwitz.DagCore.certifyRow : propext, Classical.choice, Quot.sound
+Hurwitz.DagCore.certifyTerminal : propext, Classical.choice, Quot.sound
+Hurwitz.DagCore.check_of_numeric : propext, Classical.choice, Quot.sound
+Hurwitz.Dag.wordDigits_of_packed : propext, Classical.choice, Quot.sound
+Hurwitz.Dag.FullTable.wordDigit32 : propext, Classical.choice, Quot.sound
+Hurwitz.Dag.FullTable.wordDigit42 : propext, Classical.choice, Quot.sound
+Hurwitz.Dag.FullTable.count32 : propext, Classical.choice, Quot.sound
+Hurwitz.Dag.FullTable.count42 : propext, Classical.choice, Quot.sound
+Hurwitz.Dag.FullTable.coefficients32 : propext, Classical.choice, Quot.sound
+Hurwitz.Dag.FullTable.coefficients42 : propext, Classical.choice, Quot.sound
+Hurwitz.Dag.FullTable.originalP_eq : propext, Classical.choice, Quot.sound
+Hurwitz.Dag.FullTable.originalQ_eq : propext, Classical.choice, Quot.sound
+Hurwitz.Dag.FullTable.original_interlaces : propext, Classical.choice, Quot.sound
+Hurwitz.Dag.FullTable.original_at_neg_one : propext, Classical.choice, Quot.sound

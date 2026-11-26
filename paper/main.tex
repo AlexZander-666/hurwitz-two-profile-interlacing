@@ -1,0 +1,84 @@
+\documentclass[11pt]{article}
+\pdftrailerid{}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks,pdfauthor={Bowen Zuo},pdftitle={Strict interlacing for two genus-two deformed monotone Hurwitz polynomials}]{hyperref}
+\newtheorem{theorem}{Theorem}
+\title{Strict interlacing for two genus-two deformed monotone Hurwitz polynomials}
+\author{Bowen Zuo\\ {\small East China University of Science and Technology}}
+\date{26 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For the connected $bt$-monotone Hurwitz polynomials of profiles $(3,2)$ and $(4,2)$ in genus two, we prove that the nonzero roots strictly alternate for every real $b\ne-1$. Their only common root is a simple zero; at $b=-1$ both rows vanish identically. An exact enumeration of matching factorizations produces two reciprocal polynomials. The substitution $x=b^2/(1+b)$ reduces the root comparison on the entire parameter line to five strict polynomial inequalities on two half-lines.
+\end{abstract}
+
+Write $P_b(t)=\vec H^{(bt)}_{2,2}(3,2)$ and $Q_b(t)=\vec H^{(bt)}_{2,2}(4,2)$ for the connected polynomials of Coulter and Do \cite[Prop.~4.18]{cd}. Their Conjectures~4.21--4.22 ask for real zeros and weak interlacing under increasing any one part for all real $b\notin\{0,-1\}$. Their computations include the two profiles considered here at $b=-5,-4,-3,-2,1,2,3,4,5$. The unitary specialization $b=0$ belongs to the earlier program of Coulter, Do and Moskovsky \cite{cdm}. An independent computational census covers real-rootedness of both individual rows at $b=0$ in every genus \cite[Thm.~5.2]{census}. Here the adjacent comparison is at genus two throughout the real parameter domain.
+
+\begin{theorem}
+For real $b\ne-1$, $P_b$ has four simple roots $p_1,-1,p_3,0$ and $Q_b$ has five simple roots $q_1,q_2,q_3,q_4,0$. In increasing order,
+\[
+q_1<p_1<q_2<-1<q_3<p_3<q_4<0.
+\]
+At $b=-1$, both original polynomials are identically zero.
+\end{theorem}
+
+\paragraph{Counting the coefficients.}
+For a profile $\lambda$ of total size $k$, let $e=(1\,2)(3\,4)\cdots(2k-1\,\,2k)$ be the standard matching. The two starting matchings $m$ are
+\[
+\begin{array}{rl}
+(3,2):&(1\,6)(2\,3)(4\,5)(7\,10)(8\,9),\\
+(4,2):&(1\,8)(2\,3)(4\,5)(6\,7)(9\,12)(10\,11).
+\end{array}
+\]
+The alternating cycles of $e$ and $m$ have half-lengths given by $\lambda$. Enumerate words of length $r=k+4$ in transpositions $(a_i,c_i)$ with $a_i<c_i$, odd $c_i$, and $c_1\le\cdots\le c_r$, whose product takes $m$ to $e$ by conjugation. Require the transpositions together with $e$ to generate a transitive group on $2k$ letters. The hive statistic is the number of distinct $c_i$. Execute the word right to left. Before each swap, label the alternating cycles formed with the current matching and $e$ by alternating charges, taking their maximal labels positive. The flip statistic counts swaps joining opposite charges. By \cite[Prop.~4.18]{cd}, the sum of $b^{\rm flip}t^{\rm hive}$ is $6P_b$ or $8Q_b$, respectively.
+
+For clarity, the enumeration can be reconstructed by the following recurrence. Its state records the current matching, the remaining word length, the greatest allowed odd endpoint $c$, whether $c$ has been used, and whether a swap has crossed the two initial alternating components. At zero remaining length return one precisely if the matching equals $e$ and a crossing occurred. For positive remaining length add one branch for each $a<c$ by conjugating with $(a,c)$, decreasing the length, and multiplying by $b$ if the pre-swap charges differ and by $t$ if $c$ is new. Also add the branch that skips $c$ if the pair $(c,c+1)$ is standard. That branch deletes the pair, keeps the length and crossing flag, and resets the used flag at $c-2$. With no odd endpoint admitting a transposition, a positive remaining length returns zero. The top pair must already be standard at a skip because all remaining endpoints are below $c$. Within an accepted word the initial matching is a conjugate of $e$ by the word product, so each of its alternating components lies in a single orbit of the generated group. A crossing joins those two components; in the absence of a crossing, both remain invariant. This establishes the stated transitivity test. The recurrence uses 7,003 and 72,040 reachable states, with 1,200,336 and 15,826,400 accepting paths, respectively.
+
+\paragraph{Reduced polynomials.}
+For $a=1+b\ne0$ set $x=b^2/a$. The rows just enumerated are
+\begin{align*}
+6P_b &=a^3t(t+1)\{A(x)(t^2+1)+B(x)t\},\\
+8Q_b &=a^3t\{C(x)(t^4+1)+D(x)(t^3+t)+(E(x)+2C(x))t^2\}.
+\end{align*}
+Here the rows in the table give the coefficients in ascending powers of $x$.
+\[
+\begin{array}{crrr}
+\hline &1&x&x^2\\\hline
+ A&3402&16332&7650\\
+ B&12048&58266&27516\\
+ C&16296&83724&41136\\
+ D&114256&592840&294504\\
+ E&172784&901200&450176\\\hline
+\end{array}
+\]
+The table also follows from \cite[Cor.~4.16]{cd} by cut, join, and flip. Expanding $a^3 X(x)$ for any one of the five quadratics gives $X_0 a^3+X_1a^2b^2+X_2ab^4$. Thus the identities clear to polynomial identities at $b=-1$ and both rows vanish there. The coefficients of $t$ after removing $a$ specialize to $7650/6$ and $41136/8$; in each row the common factor $1+b$ occurs exactly once.
+
+\paragraph{Proof of the order.}
+The real range of $x$ is $(-\infty,-4]\cup[0,\infty)$, since $b^2-xb-x=0$ has discriminant $x(x+4)$. Write $v=t+t^{-1}$, $v_0=-B/A$, and $f(v)=Cv^2+Dv+E$. Five strict inequalities suffice:
+\[
+ A>0,\quad C>0,\quad B-2A>0,\quad 4C-2D+E>0,\quad
+ ADB-CB^2-EA^2>0.
+\]
+All five polynomials have strictly positive coefficients upon substituting $x=s$ or $x=-4-s$. To verify this directly from the displayed quadratics, the following are the smallest coefficients of each transformed polynomial (including its constant term).
+\[
+\begin{array}{crr}
+\hline & x=s & x=-4-s\\ \hline
+ A&3402&7650\\ C&16296&41136\\
+ B-2A&5244&12216\\ 4C-2D+E&9456&25712\\
+ ADB-CB^2-EA^2&317876360256&4501591118784\\\hline
+\end{array}
+\]
+The last three inequalities give $v_0<-2$, $f(-2)>0$, and $f(v_0)<0$. As $C>0$, the roots of $f$ satisfy $v_1<v_0<v_2<-2$. Each $v<-2$ has two negative reciprocal preimages. Their order is preserved on $(-\infty,-1)$ and reversed on $(-1,0)$. This gives the displayed alternation, with the extra factor $t+1$ in $P_b$. The first and last coefficients in each reciprocal factor are nonzero; the single factors of $t$ give two simple zeros at zero. This exhausts the degrees and proves the theorem.
+
+\paragraph{Reproducibility.}
+The accompanying exact calculation independently reconstructs all 116 entries of the two coefficient arrays. The Lean~4 source certifies the weighted sums over the original connected matching words and then the two conclusions in \texttt{Hurwitz.Dag.FullTable}. ChatGPT assisted with the derivation, formalization, verification and drafting. The author takes responsibility for the manuscript.
+
+\begin{thebibliography}{9}
+\bibitem{cd} X.~Coulter and N.~Do, \emph{From Weingarten calculus for real Grassmannians to deformations of monotone Hurwitz numbers and Jucys--Murphy elements}, \href{https://arxiv.org/abs/2506.04002}{arXiv:2506.04002}, 2025.
+\bibitem{cdm} X.~Coulter, N.~Do and E.~Moskovsky, \emph{Integration on complex Grassmannians, deformed monotone Hurwitz numbers, and interlacing phenomena}, Canadian Journal of Mathematics, \href{https://doi.org/10.4153/S0008414X25101168}{doi:10.4153/S0008414X25101168}.
+\bibitem{census} Anonymous, \emph{How the zeros of deformed monotone Hurwitz polynomials approach their limits}, version 0.1.0-candidate, 26 November 2026. \href{https://doi.org/10.5281/zenodo.24546686}{doi:10.5281/zenodo.24546686}.
+\end{thebibliography}
+\end{document}

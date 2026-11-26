@@ -1,0 +1,3 @@
+32 {"accepting_terminal": 4, "cross_set": 192, "delete": 759, "hive_first": 3676, "hive_repeat": 40100, "max_path_count_bits": 21, "packed_paths": 1200336, "rejecting_terminal": 1085, "self_loop_matching": 5145, "states": 7003, "swap": 43776}
+42 {"accepting_terminal": 5, "cross_set": 288, "delete": 6081, "hive_first": 42202, "hive_repeat": 534266, "max_path_count_bits": 24, "packed_paths": 15826400, "rejecting_terminal": 11584, "self_loop_matching": 54360, "states": 72040, "swap": 576468}
+certificates.json.gz: 5330398 bytes, all 116 coefficients agree

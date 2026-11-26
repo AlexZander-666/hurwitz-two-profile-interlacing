@@ -1,0 +1,23 @@
+{
+  "phase1": [
+    "Hurwitz.FullTable.Kernel32.Matching"
+  ],
+  "phase2": [
+    "Hurwitz.FullTable.Kernel32.Geometry000",
+    "Hurwitz.FullTable.Kernel32.Geometry001",
+    "Hurwitz.FullTable.Kernel32.Geometry002",
+    "Hurwitz.FullTable.Kernel32.Values000"
+  ],
+  "phase3": [
+    "Hurwitz.FullTable.Kernel32.Checks000",
+    "Hurwitz.FullTable.Kernel32.Checks001",
+    "Hurwitz.FullTable.Kernel32.Checks002",
+    "Hurwitz.FullTable.Kernel32.Checks003",
+    "Hurwitz.FullTable.Kernel32.Checks004",
+    "Hurwitz.FullTable.Kernel32.Checks005",
+    "Hurwitz.FullTable.Kernel32.Checks006"
+  ],
+  "phase4": [
+    "Hurwitz.FullTable.Kernel32.Part000"
+  ]
+}

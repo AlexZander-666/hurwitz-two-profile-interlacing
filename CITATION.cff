@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the manuscript and the matching reproducibility edition."
+type: software
+title: "Strict interlacing for two genus-two deformed monotone Hurwitz polynomials"
+authors:
+  - family-names: "Zuo"
+    given-names: "Bowen"
+    affiliation: "East China University of Science and Technology"
+version: "1.0.0"
+date-released: "2026-11-26"
