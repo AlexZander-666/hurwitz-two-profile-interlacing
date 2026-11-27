@@ -14,4 +14,8 @@ python3 -IBu paper/reproduce.py
 bash verify.sh 3
 ~~~
 
-Python 3 runs the certificate. The named PDF uses TeX Live 2026. The Lean 4.33.1 project locks its Mathlib dependencies. Bowen Zuo, East China University of Science and Technology, is the sole author and takes responsibility for the paper. ChatGPT assisted with derivation, verification, formalization and drafting. Version 1.0.0 candidate, 26 November 2026. [Paper](paper/main.pdf) · [TeX source](paper/arxiv-source.zip) · [Software and manuscript rights](LICENSE-SCOPE.md)
+Python 3 runs the certificate. The named PDF uses TeX Live 2026. The Lean 4.33.1 project locks its Mathlib dependencies. Bowen Zuo, East China University of Science and Technology, is the sole author of the tagged releases and takes responsibility for them. ChatGPT assisted with derivation, verification, formalization and drafting. Version 1.0.0 candidate, 26 November 2026. [Paper](paper/main.pdf) · [TeX source](paper/arxiv-source.zip) · [Software and manuscript rights](LICENSE-SCOPE.md)
+
+## Authorship
+
+The tagged release v1.0.0 lists Bowen Zuo as sole author. It remains unchanged and may be cited as it is. The manuscript prepared for journal submission is joint work of Bowen Zuo and Xiaojuan Luo (corresponding author), both of East China University of Science and Technology.
